@@ -30,7 +30,6 @@ INTELLIGENT LINE FOLLOWING ROBOT
 - [Installation](#installation)
 - [Control Logic](#control-logic)
 - [Supported Operations](#supported-operations)
-- [Screenshots](#screenshots)
 - [Performance Highlights](#performance-highlights)
 - [Applications](#applications)
 - [Troubleshooting](#troubleshooting)
@@ -173,6 +172,7 @@ Key applications include **automated material transportation**, **industrial aut
 ## ⚙️ System Architecture
 
 ```mermaid
+
 flowchart TD
 
 A[Power Supply] --> B[Arduino Uno]
